@@ -1,10 +1,13 @@
 <div align="center">
 
-# Hello, I'm Dita Muffidah!👋
+# ✨ Dita Muffidah
 
 ### Aspiring Full-Stack Developer | UI/UX Enthusiast
 
 *Crafting digital experiences with precision and creativity*
+
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nditditaa@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dita-muffidah-015b86392)
 
 </div>
 
@@ -268,7 +271,7 @@ I'm always excited to discuss new projects, creative ideas, or opportunities to 
 <br>
 
 **Email:** [nditditaa@gmail.com](mailto:nditditaa@gmail.com)  
-**LinkedIn:** [Dita Muffidah](www.linkedin.com/in/dita-muffidah-015b86392)  
+**LinkedIn:** [Dita Muffidah](https://www.linkedin.com/in/dita-muffidah-015b86392)  
 **Portfolio:** *Coming Soon*
 
 <br>
