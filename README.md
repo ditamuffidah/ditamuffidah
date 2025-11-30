@@ -267,8 +267,8 @@ I'm always excited to discuss new projects, creative ideas, or opportunities to 
 
 <br>
 
-**Email:** [your.email@example.com](mailto:your.email@example.com)  
-**LinkedIn:** [Your LinkedIn Profile](https://linkedin.com/in/yourprofile)  
+**Email:** [nditditaa@gmail.com](mailto:nditditaa@gmail.com)  
+**LinkedIn:** [Dita Muffidah](www.linkedin.com/in/dita-muffidah-015b86392)  
 **Portfolio:** *Coming Soon*
 
 <br>
